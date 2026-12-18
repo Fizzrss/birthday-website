@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+:root {
+  --mint-white: #f2f9f6;
+  --sky-blue: #97cffb;
+  --dark-text: #2b2125;
+  --golden-yellow: #d29b1d;
+  --ocean-blue: #5899af;
+  --coral-red: #c63919;
+  --blue-accent: #1266c3;
+}
+
+@theme inline {
+  --color-mint: var(--mint-white);
+  --color-sky: var(--sky-blue);
+  --color-ink: var(--dark-text);
+  --color-gold: var(--golden-yellow);
+  --color-ocean: var(--ocean-blue);
+  --color-coral: var(--coral-red);
+  --color-cobalt: var(--blue-accent);
+  --font-display: var(--font-fredoka), "Fredoka", sans-serif;
+  --font-sans: var(--font-nunito), "Nunito", sans-serif;
+  --font-hand: var(--font-caveat), "Caveat", cursive;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--mint-white);
+  color: var(--dark-text);
+  font-family: var(--font-nunito), "Nunito", sans-serif;
+  overflow-x: hidden;
+}
+
+h1,
+h2,
+h3,
+h4,
+.font-display {
+  font-family: var(--font-fredoka), "Fredoka", sans-serif;
+}
+
+.font-hand {
+  font-family: var(--font-caveat), "Caveat", cursive;
+}
+
+/* Tactile playful button & card helpers */
+.playful-border {
+  border: 2.5px solid #2b2125;
+}
+
+.playful-shadow {
+  box-shadow: 0 6px 0 #2b2125;
+}
+
+.playful-shadow-sm {
+  box-shadow: 0 4px 0 #2b2125;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
